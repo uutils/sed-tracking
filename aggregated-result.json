@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-01T06:36:49Z",
+  "timestamp": "2026-12-03T07:51:30Z",
   "summary": {
     "total": 65,
-    "passed": 24,
-    "failed": 33,
+    "passed": 25,
+    "failed": 32,
     "skipped": 8,
-    "duration_seconds": 5
+    "duration_seconds": 4
   },
   "environment": {
     "rust_sed_version": "0.3.0",
@@ -19,8 +19,8 @@
     },
     {
       "name": "8to7",
-      "status": "FAIL",
-      "error": "Exit code: 1"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "badenc",
