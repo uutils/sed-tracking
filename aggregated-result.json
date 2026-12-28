@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-27T22:08:05Z",
+  "timestamp": "2026-12-28T09:41:24Z",
   "summary": {
-    "total": 65,
-    "passed": 25,
+    "total": 64,
+    "passed": 24,
     "failed": 32,
     "skipped": 8,
-    "duration_seconds": 4
+    "duration_seconds": 2
   },
   "environment": {
     "rust_sed_version": "0.3.0",
@@ -36,11 +36,6 @@
       "name": "bsd-wrapper",
       "status": "FAIL",
       "error": "Exit code: 1"
-    },
-    {
-      "name": "bsd",
-      "status": "PASS",
-      "error": ""
     },
     {
       "name": "bug32082",
